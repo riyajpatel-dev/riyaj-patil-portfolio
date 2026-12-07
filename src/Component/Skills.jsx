@@ -1,7 +1,7 @@
 import React from "react";
-import backgroundImage from "../Image/image.jpg";
 
 import {
+  FaJava,
   FaReact,
   FaJs,
   FaHtml5,
@@ -9,56 +9,130 @@ import {
   FaNodeJs,
   FaGitAlt,
   FaGithub,
+  FaDocker,
+  FaAws,
+  FaLinux,
+  FaDatabase,
+  FaShieldAlt,
+  FaSitemap,
+  FaSyncAlt,
+  FaUsersCog,
+  FaBug,
+  FaFlask,
+  FaProjectDiagram,
+  FaServer,
 } from "react-icons/fa";
 import {
+  SiSpringboot,
+  SiSpring,
+  SiSpringsecurity,
+  SiHibernate,
+  SiTypescript,
   SiNextdotjs,
-  SiTailwindcss,
-  SiMui,
-  SiExpress,
+  SiPostgresql,
+  SiMysql,
   SiMongodb,
-  SiVite,
+  SiRedis,
+  SiElasticsearch,
+  SiApachecassandra,
+  SiApachekafka,
+  SiRabbitmq,
+  SiKubernetes,
+  SiJenkins,
+  SiGithubactions,
+  SiApachemaven,
+  SiJunit5,
+  SiPostman,
+  SiPrometheus,
+  SiGrafana,
+  SiSplunk,
 } from "react-icons/si";
 
 export default function Skills() {
   const skills = [
     {
-      title: "Frontend",
-      description: "Building modern and responsive user interfaces",
+      title: "Languages",
+      description: "Core languages I write code in",
       skills: [
-        { name: "React.js", icon: FaReact },
-        { name: "Next.js", icon: SiNextdotjs },
+        { name: "Java", icon: FaJava },
+        { name: "TypeScript", icon: SiTypescript },
         { name: "JavaScript", icon: FaJs },
+        { name: "SQL", icon: FaDatabase },
+        { name: "PL/SQL", icon: FaDatabase },
         { name: "HTML5", icon: FaHtml5 },
         { name: "CSS3", icon: FaCss3Alt },
-        { name: "Tailwind CSS", icon: SiTailwindcss },
-        { name: "Material UI", icon: SiMui },
       ],
     },
     {
-      title: "Backend",
-      description: "Developing APIs and server-side applications",
+      title: "Backend & Frameworks",
+      description: "Building secure microservices and REST APIs",
       skills: [
+        { name: "Spring Boot", icon: SiSpringboot },
+        { name: "Spring MVC", icon: SiSpring },
+        { name: "Spring Security", icon: SiSpringsecurity },
+        { name: "Spring Data JPA", icon: SiSpring },
+        { name: "Spring Cloud", icon: SiSpring },
+        { name: "Hibernate", icon: SiHibernate },
         { name: "Node.js", icon: FaNodeJs },
-        { name: "Express.js", icon: SiExpress },
-        { name: "REST API", icon: FaNodeJs },
+        { name: "React.js", icon: FaReact },
+        { name: "Next.js", icon: SiNextdotjs },
       ],
     },
     {
-      title: "Database",
-      description: "Working with data and database technologies",
+      title: "Databases & Messaging",
+      description: "Data storage, caching and event streaming",
       skills: [
+        { name: "PostgreSQL", icon: SiPostgresql },
+        { name: "MySQL", icon: SiMysql },
         { name: "MongoDB", icon: SiMongodb },
-        { name: "Mongoose", icon: SiMongodb },
+        { name: "Cassandra", icon: SiApachecassandra },
+        { name: "Elasticsearch", icon: SiElasticsearch },
+        { name: "Redis", icon: SiRedis },
+        { name: "Oracle", icon: FaDatabase },
+        { name: "Apache Kafka", icon: SiApachekafka },
+        { name: "RabbitMQ", icon: SiRabbitmq },
       ],
     },
     {
-      title: "Tools & Workflow",
-      description: "Tools I use for development and deployment",
+      title: "DevOps & Cloud",
+      description: "CI/CD, containers and deployment tools",
       skills: [
+        { name: "Docker", icon: FaDocker },
+        { name: "Kubernetes", icon: SiKubernetes },
+        { name: "Jenkins", icon: SiJenkins },
+        { name: "GitHub Actions", icon: SiGithubactions },
+        { name: "AWS", icon: FaAws },
+        { name: "Linux", icon: FaLinux },
         { name: "Git", icon: FaGitAlt },
         { name: "GitHub", icon: FaGithub },
-        { name: "Vite", icon: SiVite },
-        { name: "Vercel", icon: SiVite },
+        { name: "Maven", icon: SiApachemaven },
+      ],
+    },
+    {
+      title: "Testing & Monitoring",
+      description: "Quality, observability and debugging",
+      skills: [
+        { name: "JUnit", icon: SiJunit5 },
+        { name: "Mockito", icon: FaFlask },
+        { name: "Postman", icon: SiPostman },
+        { name: "ELK Stack", icon: SiElasticsearch },
+        { name: "Prometheus", icon: SiPrometheus },
+        { name: "Grafana", icon: SiGrafana },
+        { name: "Splunk", icon: SiSplunk },
+      ],
+    },
+    {
+      title: "Concepts",
+      description: "Engineering practices I follow every day",
+      skills: [
+        { name: "Microservices", icon: FaSitemap },
+        { name: "Event-Driven Arch.", icon: FaSyncAlt },
+        { name: "REST APIs", icon: FaServer },
+        { name: "OAuth2 & JWT", icon: FaShieldAlt },
+        { name: "RBAC", icon: FaUsersCog },
+        { name: "Root Cause Analysis", icon: FaBug },
+        { name: "CI/CD", icon: FaProjectDiagram },
+        { name: "OOP & Agile", icon: FaProjectDiagram },
       ],
     },
   ];
@@ -67,7 +141,7 @@ export default function Skills() {
     <>
       <section
         id="skills"
-        className="relative overflow-hidden  px-4 py-24 sm:px-6 lg:px-8"
+        className="relative overflow-hidden px-4 py-24 sm:px-6 lg:px-8"
       >
         {/* Background Glow */}
         <div className="pointer-events-none absolute left-1/2 top-20 h-72 w-72 -translate-x-1/2 rounded-full bg-purple-600/10 blur-[120px]" />
@@ -84,18 +158,17 @@ export default function Skills() {
             </h2>
 
             <p className="mt-4 text-sm leading-6 text-gray-400 sm:text-base">
-              Technologies and tools I use to build modern, responsive and
-              scalable web applications.
+              Technologies and tools I use to build scalable microservices,
+              secure REST APIs and production-ready backend systems.
             </p>
           </div>
 
           {/* Skills Grid */}
-          <div className="grid gap-6 md:grid-cols-2 ">
+          <div className="grid gap-6 md:grid-cols-2">
             {skills.map((category) => (
               <div
                 key={category.title}
                 className="
-                 
                 group
                 relative
                 overflow-hidden
@@ -243,9 +316,9 @@ export default function Skills() {
           "
           >
             <p className="text-sm text-gray-400">
-              Always learning, experimenting and improving my skills to build{" "}
+              Always learning, optimizing and shipping{" "}
               <span className="font-semibold text-yellow-400">
-                better digital experiences.
+                reliable, well-tested backend systems.
               </span>
             </p>
           </div>
